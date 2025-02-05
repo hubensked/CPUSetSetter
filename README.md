@@ -1,4 +1,4 @@
-# textlint
+# spoon
 東北きりたん歌唱データベース（きりたん歌唱DB）の最新ラベルデータを共有するためのリポジトリです．データベースの本体は[こちら](https://zunko.jp/kiridev/login.php)からダウンロードできます．midi_label，mono_labelに加えてMusicXMLも公開しました．
 
 ## 学会発表や論文投稿において文献の引用が必要な場合
